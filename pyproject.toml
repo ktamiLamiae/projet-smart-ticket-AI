@@ -1,0 +1,34 @@
+[project]
+name = "projet-smart-ticket-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Loubna Ait Hra", email = "loubnaaithra@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.0",
+    "httpx>=0.29.0",
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "nltk>=3.10.4",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "pydantic>=2.14.4",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+    "sqlalchemy>=2.1.10",
+    "streamlit>=1.68.0",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[project.scripts]
+projet-smart-ticket-ai = "projet_smart_ticket_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.12.24,<0.13.0"]
+build-backend = "uv_build"
